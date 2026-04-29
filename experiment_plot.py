@@ -1,3 +1,6 @@
+#Code by Amelia Spadaccini 04/29/2026
+#Adapted from Joel Johnson's code via Claude
+
 import matplotlib.pyplot as plt #must use to achieve desired styling
 import matplotlib.animation as animation #not necessary for the static plot, but can be used in terms of plotting according to time
 import matplotlib.colors as mcolors #for custom colormap based on Fresnel zone radius
